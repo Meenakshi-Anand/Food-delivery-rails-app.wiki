@@ -113,7 +113,7 @@
 | -------------      |:-------------:| -----:                    |
 | `id`               | integer       | not null, primary key     |
 | `order_id`         | integer       | not null, foreign key     |
-| `description`      | string        |                           |
+| `description`      | text          | not null                  |
 | `created_at`       | datetime      | not null                  |
 | `updated_at`       | datetime      | not null                  |
 
