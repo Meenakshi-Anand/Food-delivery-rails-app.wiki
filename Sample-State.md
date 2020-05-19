@@ -1,6 +1,6 @@
 ```javascript
 {
- entities: {
+ entities: {}
     
 }
 ```
